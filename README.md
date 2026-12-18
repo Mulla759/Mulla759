@@ -3,6 +3,10 @@
   Recommended repo metadata for GitHub SEO (set these in the repo's "About" panel):
     Description: AI Product Manager & full-stack builder — LLM, RAG, and agentic AI products. CS + Economics @ UMN.
     Topics: ai-product-manager, product-management, llm, rag, agentic-ai, machine-learning, full-stack, ai-products, portfolio
+  Abdullahi Abdi — GitHub profile README (repo must be named: mulla759/mulla759)
+  Recommended repo metadata for GitHub SEO (set these in the repo's "About" panel):
+    Description: AI Product Manager & full-stack builder — LLM, RAG, and agentic AI products. CS + Economics @ UMN.
+    Topics: ai-product-manager, product-management, llm, rag, agentic-ai, machine-learning, full-stack, ai-products, portfolio
   TODO: replace RESUME_LINK and PORTFOLIO_LINK with real URLs.
 -->
 
@@ -14,7 +18,7 @@
 </p>
 
 <p align="center">
-  Aspiring AI Product Manager &nbsp;·&nbsp; builder of LLM, RAG, and agentic AI products &nbsp;·&nbsp; CS + Economics @ University of Minnesota, SWE @ Westinghouse Nuclear
+  AI Builder &nbsp;·&nbsp; builder of LLM, RAG, and agentic AI products &nbsp;·&nbsp; CS + Economics @ University of Minnesota, SWE @ Westinghouse Nuclear
 </p>
 
 <p align="center">
